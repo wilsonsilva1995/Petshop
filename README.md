@@ -1,33 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pet Shop Dev
 
-## Getting Started
+Plataforma online para Pet Shop Dev com serviços de banho, tosa, consulta veterinária, vacinação, hotel para pets e mais.
 
-First, run the development server:
+## Sobre o Projeto
+
+Este é um projeto Next.js moderno que apresenta os serviços de um pet shop, com design responsivo e experiência de usuário otimizada.
+
+## Tecnologias Utilizadas
+
+- [Next.js 16](https://nextjs.org) - Framework React
+- [TypeScript](https://www.typescriptlang.org) - Tipagem estática
+- [Tailwind CSS](https://tailwindcss.com) - Estilização
+- [AOS (Animate On Scroll)](https://michalsnik.github.io/aos) - Animações
+- [Embla Carousel](https://www.emblacarousel.com) - Carrossel
+- [Lucide React](https://lucide.dev) - Ícones
+- [Phosphor Icons](https://phosphoricons.com) - Mais ícones
+
+## Início Rápido
+
+### Pré-requisitos
+- Node.js 18+ 
+- npm ou yarn
+
+### Instalação
 
 ```bash
+# Clone o repositório
+git clone <seu-repositorio>
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no seu navegador para ver o resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts Disponíveis
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev      # Inicia servidor de desenvolvimento
+npm run build    # Build para produção
+npm start        # Inicia servidor de produção
+npm run lint     # Executa linter TypeScript
+```
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
+### Vercel (Recomendado)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Este projeto é otimizado para deploy no Vercel:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
+
+Faça push para seu repositório GitHub e conecte-o no [Vercel Dashboard](https://vercel.com).
+
+## Estrutura do Projeto
+
+```
+src/
+├── app/
+│   ├── layout.tsx        # Layout principal
+│   ├── page.tsx          # Página inicial
+│   ├── _components/      # Componentes da página inicial
+│   ├── contatos/         # Página de contatos
+│   └── sobre/            # Página sobre
+├── components/
+│   └── ui/               # Componentes reutilizáveis
+├── lib/
+│   └── utils.ts          # Utilitários
+└── app/
+    └── globals.css       # Estilos globais
+```
+
+## Páginas
+
+- `/` - Página inicial com serviços, sobre e depoimentos
+- `/contatos` - Página de contatos
+- `/sobre` - Página sobre o pet shop
+
+## Contato
+
+Email: wilsonavengers595@gmail.com
+WhatsApp: (081) 99793-1564
+
+## Licença
+
+Este projeto está sob a licença MIT.
 
 ## Deploy on Vercel
 
